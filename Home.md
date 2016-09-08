@@ -1,9 +1,38 @@
 [![Gorgon](http://gorgon.wustl.edu/images/banner.png)](http://gorgon.wustl.edu/)
-# Welcome to the Gorgon Wiki!
+# Welcome to the Gorgon-Legacy (v2.3) Wiki!
 
-Gorgon is an interactive molecular modeling system specifically geared towards cryo-EM and other low resolution structures of macromolecular complexes. The long term goal of the gorgon project is to be able to address to every part of the molecular modeling pipeline starting from the initial volumetric reconstruction of the complex all the way to the final placement of each individual atom. [More details.](http://gorgon.wustl.edu/index.php)
+Gorgon is an interactive molecular modeling system specifically geared towards cryo-EM and other low resolution structures of macromolecular complexes. The long term goal of the gorgon project is to be able to address every part of the molecular modeling pipeline starting from the initial volumetric reconstruction of the complex all the way to the final placement of each individual atom. [More details.](http://gorgon.wustl.edu/index.php)
 
-* [[Getting Started]]
-* [[Development]]
-  * [[Code]]
-  * [[Build]]
+---
+
+## Download and Install
+
+- [Download and install Anaconda](https://www.continuum.io/downloads)
+
+- In a terminal run:
+  ```
+  $ conda install gorgon-legacy -c GorgonCryoEM -c \
+  GorgonCryoEM/label/dependency -c conda-forge
+  
+  $ gorgon-legacy
+  ```
+
+## Other Downloads
+
+[Gorgon Website (for sample data, publications, and others)](http://gorgon.wustl.edu/pages/download.php)
+
+## Documentation and Help
+
+[GitHub Wiki (for help on coding and building)](https://github.com/GorgonCryoEM/Gorgon/wiki)
+
+[Gorgon Website (for help on using the software and academic papers)](http://gorgon.wustl.edu)
+
+[Doxygen Documentation](https://gorgoncryoem.github.io/Gorgon)
+
+## Bugs, Requests and Suggestions
+
+Submit a bug report or a feature request on [GitHub](https://github.com/GorgonCryoEM/Gorgon/issues/new).
+
+### Contact Us
+
+If you want to get in touch, drop a line [here](http://gorgon.wustl.edu/pages/contactUs.php).
